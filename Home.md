@@ -8,7 +8,7 @@ Here is my text.
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 ## Heading 2
 ![](https://github.com/becapicula/Writing-Samples/blob/main/tumblr_ohzwdpES1B1rg3vrmo1_1280.jpg?raw=true)
-### Heading 3
+### This is a long title for a place to link to!
 #Table of Contents 
 1. [My Topic Title](#Heading-1)
 2. [My topic subtitle](#my-topic-subtitle)
