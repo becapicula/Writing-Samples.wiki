@@ -11,6 +11,6 @@ Here is my text.
 ### This is a long title for a place to link to!
 #Table of Contents 
 1. [My Topic Title](#Heading-1)
-2. [My topic subtitle](#my-topic-subtitle)
+2. [My topic subtitle](#this-is-a-long-title-for-a-place-to-link-to)
 #### Heading 4
 [rebeca_mayorga@icloud.com](mailto:rebeca_mayorga@icloud.com)
