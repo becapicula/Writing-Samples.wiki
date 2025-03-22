@@ -7,6 +7,7 @@ Here is my text.
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 ## Heading 2
+![](https://github.com/becapicula/Writing-Samples/blob/main/tumblr_ohzwdpES1B1rg3vrmo1_1280.jpg?raw=true)
 ### Heading 3
 #Table of Contents 
 1. [My Topic Title](#Heading-1)
